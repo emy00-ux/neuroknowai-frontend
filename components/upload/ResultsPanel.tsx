@@ -27,7 +27,6 @@ export default function ResultsPanel({ result, onReset }: Props) {
     const a = document.createElement("a")
     a.href = url
     a.download = result!.document_id + ".json"
-
     a.click()
   }
 
